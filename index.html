@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#164b3b">
+  <meta name="description" content="Learn the patterns in your Week 10 TOEFL Structure worksheet, one question at a time.">
+  <title>TOEFL Structure Studio</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#lesson">Skip to the lesson</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>Structure Studio</span>
+      </div>
+      <div class="progress-summary">
+        <span id="progress-label">0 of 20 practised</span>
+        <progress id="overall-progress" value="0" max="20" aria-label="Questions practised"></progress>
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="hero" aria-labelledby="main-title">
+      <img class="hero-image" src="./assets/study-desk.webp" alt="" fetchpriority="high" width="1080" height="560">
+      <div class="hero-content">
+        <p class="kicker">Prep IS English <span aria-hidden="true">/</span> Week 10</p>
+        <h1 id="main-title">TOEFL Structure<br>review</h1>
+        <p>Choose a question from your worksheet. See how its words fit together, then try the same pattern in new sentences.</p>
+      </div>
+    </section>
+
+    <div class="workspace">
+      <aside class="question-panel" aria-labelledby="question-list-title">
+        <div class="question-panel-heading">
+          <h2 id="question-list-title">Worksheet questions</h2>
+          <p>Start with one you missed.</p>
+        </div>
+        <nav id="question-grid" class="question-grid" aria-label="Worksheet questions"></nav>
+        <div class="legend">
+          <span><i class="legend-started" aria-hidden="true"></i> Started</span>
+          <span><i class="legend-done" aria-hidden="true">✓</i> Practised</span>
+        </div>
+      </aside>
+
+      <section id="lesson" class="lesson" aria-labelledby="lesson-title" tabindex="-1">
+        <header class="lesson-heading">
+          <div class="lesson-meta">
+            <span id="question-tag" class="question-tag">Question 1</span>
+            <span id="group-tag"></span>
+          </div>
+          <h2 id="lesson-title">Loading question…</h2>
+          <div class="mode-tabs" role="tablist" aria-label="Lesson activities">
+            <button id="presentation-tab" type="button" role="tab" aria-selected="true" aria-controls="activity" data-action="mode" data-value="presentation">Presentation</button>
+            <button id="practice-tab" type="button" role="tab" aria-selected="false" aria-controls="activity" tabindex="-1" data-action="mode" data-value="practice">Practice <span>2</span></button>
+          </div>
+        </header>
+        <div id="activity" class="activity" role="tabpanel" aria-labelledby="presentation-tab"></div>
+      </section>
+    </div>
+    <noscript><p>Turn on JavaScript to open the lessons and check your answers.</p></noscript>
+  </main>
+</body>
+</html>
